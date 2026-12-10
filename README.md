@@ -23,8 +23,13 @@ A practical, player-friendly guide for **RedM roleplay and PvP server owners, ad
 - **[Interactive GitHub Pages Guide](https://bulasmam.github.io/redm-pc-check-guide/)**
 
 ## Free Browser Tools for RedM & FiveM Staff (No Account Needed)
+- **[Online Windows BAM Parser (EN)](https://mythos.ac/en/bam-parser) · [(TR)](https://mythos.ac/bam-parser)** — Parse exported Windows BAM (`.reg`) timelines locally in browser RAM with username masking and CSV export.
 - **[Mythos Analyzer (EN)](https://mythos.ac/en/analyzer) · [(TR)](https://mythos.ac/analyzer)** — Inspect suspicious downloaded files safely before running them on your PC.
 - **[Free Mythos Staff Tools](https://mythos.ac/en/tools)** — Browser-local server config checker, crash helper, ID converter, rules generator, and checklist tools.
+
+## Security & Next-Gen Guides
+- **[RedM PC Check Hub](https://mythos.ac/en/redm-pc-check)** · **[What Is Anti-Cheat in FiveM & RedM?](https://mythos.ac/en/what-is-anti-cheat)**
+- **[GTA 6 RP & Project ROME Security Roadmap](https://mythos.ac/en/gta-6-rp-project-rome)**
 
 ## Automated 1-Minute RedM & FiveM Player Checks
 - **Documentation Hub:** [https://mythos.ac/docs](https://mythos.ac/docs)
